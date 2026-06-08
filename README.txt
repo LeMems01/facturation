@@ -9,31 +9,8 @@
   • Navigateur moderne avec accès HTTPS ou localhost (requis pour la caméra)
   • Connexion internet pour charger Bootstrap 5 et QuaggaJS (CDN)
 
-─── INSTALLATION RAPIDE ────────────────────────────────────────────────────────
 
-  Option 1 – XAMPP / WAMP (recommandé)
-  ─────────────────────────────────────
-  1. Copier le dossier « facturation » dans :
-       XAMPP : C:\xampp\htdocs\
-       WAMP  : C:\wamp64\www\
-  2. Démarrer Apache.
-  3. Ouvrir : http://localhost/facturation/
-  4. La BASE_URL est auto-détectée. Si le dossier porte un autre nom,
-     modifier la ligne dans config/config.php :
-       define('BASE_URL', '/NOM_DU_DOSSIER/');
-
-  Option 2 – Serveur PHP intégré
-  ────────────────────────────────
-  Dans un terminal, depuis le dossier « facturation » :
-       php -S localhost:8080
-  Puis ouvrir : http://localhost:8080/
-
-  Option 3 – Serveur distant (HTTPS)
-  ─────────────────────────────────────
-  Uploader le dossier « facturation » via FTP/SFTP dans le répertoire public.
-  La caméra fonctionne nativement en HTTPS.
-
-─── COMPTES PAR DÉFAUT ──────────────────────────────────────────────────────────
+─── COMPTES PAR DÉFAUT 
 
   ┌─────────────────┬──────────────────┬───────────────────────────┐
   │  Identifiant    │  Mot de passe    │  Rôle                     │
@@ -45,7 +22,7 @@
 
   ⚠  Changer les mots de passe après la première connexion.
 
-─── UTILISATION DU SCANNER ──────────────────────────────────────────────────────
+─── UTILISATION DU SCANNER 
 
   Les deux pages avec scanner de codes-barres :
     1. modules/produits/enregistrer.php   → Enregistrement d'un produit
@@ -61,7 +38,7 @@
   ⚠  La caméra nécessite HTTPS ou localhost (restriction des navigateurs modernes).
   ⚠  Sur mobile, utiliser Chrome ou Firefox avec accès à la caméra arrière.
 
-─── STRUCTURE DES FICHIERS ──────────────────────────────────────────────────────
+─── STRUCTURE DES FICHIERS 
 
   facturation/
   ├── index.php                        Tableau de bord
@@ -101,12 +78,8 @@
   │   └── rapport-mensuel.php           Ventes par mois
   └── README.txt                        Ce fichier
 
-─── PERMISSIONS FICHIERS (Linux/Mac) ───────────────────────────────────────────
 
-  chmod 664 data/*.json
-  chmod 755 data/
-
-─── SÉCURITÉ ────────────────────────────────────────────────────────────────────
+─── SÉCURITÉ 
 
   • Mots de passe hachés avec password_hash() (bcrypt, coût 10)
   • Sessions sécurisées avec session_regenerate_id() à la connexion
@@ -114,10 +87,10 @@
   • Verrouillage des fichiers JSON (flock) pour les écritures concurrentes
   • Contrôle d'accès RBAC sur chaque page
 
-─── LIBRAIRIES EXTERNES (CDN) ───────────────────────────────────────────────────
+─── LIBRAIRIES EXTERNES (CDN) 
 
   • Bootstrap 5.3.2   https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/
   • Bootstrap Icons   https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/
   • QuaggaJS 0.12.1   https://cdnjs.cloudflare.com/ajax/libs/quagga/0.12.1/
 
-═══════════════════════════════════════════════════════════════════════════════
+
