@@ -1,0 +1,26 @@
+[
+  {
+    "identifiant": "admin",
+    "mot_de_passe": "$2y$10$arE5SlEg2FqbB0b.fAuYNOO.Rdz3TmUx6FIb4gr29A7ZE5fIz40CW",
+    "role": "superadmin",
+    "nom_complet": "Super Administrateur",
+    "date_creation": "2026-01-01",
+    "actif": true
+  },
+  {
+    "identifiant": "manager1",
+    "mot_de_passe": "$2y$10$WkzWHhi5kh.tmFvyHIC8xePSECGW1rZyx6ImmeqgBGC8ZN0Eya6.G",
+    "role": "manager",
+    "nom_complet": "Manager Principal",
+    "date_creation": "2026-01-01",
+    "actif": true
+  },
+  {
+    "identifiant": "caissier1",
+    "mot_de_passe": "$2y$10$a2/TNVZmpqAIjRB3yP3Sfeeun/jLWJLuY3i.9e.D/jE45u4nyjuCG",
+    "role": "caissier",
+    "nom_complet": "Caissier Principal",
+    "date_creation": "2026-01-01",
+    "actif": true
+  }
+]

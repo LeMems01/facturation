@@ -1,0 +1,58 @@
+[
+    {
+        "code_barre": "3017620422003",
+        "nom": "Huile de palme 1L",
+        "prix_unitaire_ht": 1200,
+        "date_expiration": "2027-06-30",
+        "quantite_stock": 50,
+        "date_enregistrement": "2026-01-01"
+    },
+    {
+        "code_barre": "6001007000082",
+        "nom": "Savon de Marseille 200g",
+        "prix_unitaire_ht": 450,
+        "date_expiration": "2028-12-31",
+        "quantite_stock": 120,
+        "date_enregistrement": "2026-01-01"
+    },
+    {
+        "code_barre": "5449000000996",
+        "nom": "Eau minérale 1.5L",
+        "prix_unitaire_ht": 600,
+        "date_expiration": "2027-03-15",
+        "quantite_stock": 8,
+        "date_enregistrement": "2026-01-01"
+    },
+    {
+        "code_barre": "8710908525780",
+        "nom": "Farine de blé 1kg",
+        "prix_unitaire_ht": 850,
+        "date_expiration": "2026-12-01",
+        "quantite_stock": 35,
+        "date_enregistrement": "2026-01-01"
+    },
+    {
+        "code_barre": "12107117",
+        "nom": "PC Portable",
+        "prix_unitaire_ht": 5000,
+        "date_expiration": "2026-06-30",
+        "quantite_stock": 20,
+        "date_enregistrement": "2026-06-05"
+    },
+    {
+        "code_barre": "6009879794687",
+        "nom": "ZEST MANGUE",
+        "prix_unitaire_ht": 1000,
+        "date_expiration": "2026-07-02",
+        "quantite_stock": 99,
+        "date_enregistrement": "2026-06-05"
+    },
+    {
+        "code_barre": "8135112148912",
+        "nom": "EAU",
+        "prix_unitaire_ht": 500,
+        "date_expiration": "2026-07-05",
+        "quantite_stock": 100,
+        "date_enregistrement": "2026-06-05"
+    }
+]

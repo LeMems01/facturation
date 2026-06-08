@@ -1,0 +1,118 @@
+/*
+ * assets/css/style.css
+ * Feuille de style principale – Système de Facturation
+ */
+
+/* ── Variables ─────────────────────────────────────────────────────────────── */
+:root {
+  --primary:      #0d6efd;
+  --success:      #198754;
+  --scanner-bg:   #111;
+  --scanner-h:    280px;
+  --border-r:     .5rem;
+}
+
+/* ── Général ────────────────────────────────────────────────────────────────── */
+body {
+  background-color: #f4f6fb;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+
+code { font-size: .85em; }
+
+/* ── Navbar ─────────────────────────────────────────────────────────────────── */
+.navbar-brand { letter-spacing: .5px; }
+.role-badge   { font-size: .7em; opacity: .85; background: rgba(255,255,255,.2); }
+
+/* ── Cards d'action (dashboard) ─────────────────────────────────────────────── */
+.action-card {
+  transition: transform .15s ease, box-shadow .15s ease;
+  color: inherit;
+}
+.action-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.12) !important;
+  color: inherit;
+}
+
+/* ── Scanner ─────────────────────────────────────────────────────────────────── */
+.scanner-viewport {
+  position: relative;
+  width: 100%;
+  height: var(--scanner-h);
+  background: var(--scanner-bg);
+  border-radius: var(--border-r);
+  overflow: hidden;
+  border: 2px solid #333;
+}
+
+/* Ligne animée de scan */
+.scanner-viewport::after {
+  content: '';
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 50%;
+  height: 2px;
+  background: rgba(0, 255, 0, .6);
+  box-shadow: 0 0 8px 2px rgba(0, 255, 0, .4);
+  animation: scanline 2s linear infinite;
+  z-index: 10;
+  pointer-events: none;
+}
+@keyframes scanline {
+  0%   { top: 20%; opacity: 1; }
+  50%  { top: 80%; opacity: .8; }
+  100% { top: 20%; opacity: 1; }
+}
+
+/* Flash vert lors d'une détection */
+.scanner-viewport.detected {
+  border-color: #00ff00 !important;
+  box-shadow: 0 0 15px rgba(0, 255, 0, .5);
+  transition: border-color .1s, box-shadow .1s;
+}
+
+/* Conteneur vidéo QuaggaJS */
+#interactive.viewport {
+  width: 100%;
+  height: 100%;
+}
+#interactive.viewport video,
+#interactive.viewport canvas {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+}
+/* Canvas overlay QuaggaJS */
+canvas.drawingBuffer {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ── Tables ─────────────────────────────────────────────────────────────────── */
+.table th { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; }
+.font-monospace { font-family: 'Consolas', 'Courier New', monospace; }
+
+/* ── Footer ─────────────────────────────────────────────────────────────────── */
+.footer { margin-top: auto; }
+
+/* ── Print ───────────────────────────────────────────────────────────────────── */
+@media print {
+  nav, footer, .btn, form, .alert { display: none !important; }
+  body { background: white; }
+  .card { box-shadow: none !important; border: 1px solid #ddd !important; }
+}
+
+/* ── Responsive scanner height ───────────────────────────────────────────────── */
+@media (max-width: 576px) {
+  :root { --scanner-h: 220px; }
+}

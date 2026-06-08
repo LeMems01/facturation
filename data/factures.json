@@ -1,0 +1,20 @@
+[
+    {
+        "id_facture": "FAC-20260605-001",
+        "date": "2026-06-05",
+        "heure": "15:15:49",
+        "caissier": "manager1",
+        "articles": [
+            {
+                "code_barre": "6009879794687",
+                "nom": "ZEST MANGUE",
+                "prix_unitaire_ht": 1000,
+                "quantite": 1,
+                "sous_total_ht": 1000
+            }
+        ],
+        "total_ht": 1000,
+        "tva": 180,
+        "total_ttc": 1180
+    }
+]
